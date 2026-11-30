@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment configuration
+.env
+
+# Generated reports
+generated_reports/
+
+# Temporary files
+*.tmp
